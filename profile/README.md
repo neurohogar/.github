@@ -17,6 +17,8 @@ Most productivity tools are built for brains that already find it easy to start.
 
 **[Tareas Hogar](https://github.com/neurohogar/tareas-hogar)**: a calm household task list (PWA) that works offline. Recurring tasks come back on their own, each task can show its first step, a minimal version counts as done, and late tasks read as a date, not a warning. In Spanish.
 
+**[Menú](https://github.com/neurohogar/meal-planner)**: a shared household recipe and monthly meal planner (PWA) with live group sync. Recipes, ingredients, portions and carbs per portion are just plain data — no food rules, limits or warnings. Warm dark theme, responsive navigation, in active development (groups and recipes live; monthly calendar and shopping list next). In Spanish.
+
 ### How it is built
 
 Every feature goes through a pipeline of ten AI roles (analysis, specification, Gherkin, implementation, cleanup, architecture, hardening and QA) with deterministic gates: generated acceptance tests, property tests, complexity (CRAP), duplication and **mutation testing** on every rule. People decide what to build; the gates decide whether it is done.
@@ -47,6 +49,8 @@ La mayoría de las herramientas de productividad están hechas para cabezas a la
 **Proyectos**
 
 [Tareas Hogar](https://github.com/neurohogar/tareas-hogar): una lista de tareas del hogar tranquila (PWA) que funciona sin conexión. Las tareas que se repiten vuelven solas, cada tarea puede mostrar su primer paso, una versión mínima cuenta como hecha y las tareas atrasadas se leen como una fecha, no como una advertencia. [Leer en español](https://github.com/neurohogar/tareas-hogar/blob/main/README.es.md).
+
+[Menú](https://github.com/neurohogar/meal-planner): una app compartida por grupos (PWA) para cargar recetas, armar el menú del mes y sacar la lista de compras, con sincronización en vivo. Sin reglas ni avisos sobre las comidas: las porciones y los carbohidratos por porción son solo datos. Tema oscuro cálido y navegación adaptable; en desarrollo activo (grupos y recetas ya funcionando; calendario mensual y lista de compras a continuación).
 
 **Cómo se construye**
 

@@ -17,6 +17,8 @@ Most productivity tools are built for brains that already find it easy to start.
 
 **[Tareas Hogar](https://github.com/neurohogar/tareas-hogar)**: a calm household task list (PWA) that works offline. Recurring tasks come back on their own, each task can show its first step, a minimal version counts as done, and late tasks read as a date, not a warning. In Spanish.
 
+<a href="https://github.com/neurohogar/meal-planner"><img src="https://raw.githubusercontent.com/neurohogar/meal-planner/master/docs/screenshots/social-preview.png" alt="Menú" width="640"></a>
+
 **[Menú](https://github.com/neurohogar/meal-planner)**: a shared household recipe and monthly meal planner (PWA) with live group sync. Recipes, ingredients, portions and carbs per portion are just plain data — no food rules, limits or warnings. Warm dark theme, responsive navigation, in active development (groups and recipes live; monthly calendar and shopping list next). In Spanish.
 
 ### How it is built
